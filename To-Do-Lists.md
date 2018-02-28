@@ -1,6 +1,6 @@
 * ログイン認証
-** gem devise
+   * gem devise
 * 静的コード解析
-** Rubucop
+   * Rubucop
 * デプロイ
-** Capistrano
+   * Capistrano
