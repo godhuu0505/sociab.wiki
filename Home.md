@@ -7,3 +7,6 @@ instagramにスケジュール機能が付いた感じをイメージ
 * 写真の投稿
 * フォロー/アンフォロー
 * タイムラインorスケジュール表
+
+## ラフイメージ
+https://cacoo.com/diagrams/0C1VUVQvQ1AgQeQ1
